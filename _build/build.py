@@ -7,7 +7,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREVIEW=sys.argv[1:2]==['preview']
 OUT=os.path.abspath(sys.argv[2]) if PREVIEW else ROOT
 if PREVIEW: shutil.copytree(ROOT+'/img',OUT+'/img',dirs_exist_ok=True)
-SITE='https://www.dgeosci.com'
+SITE='https://dgeosci.com'
 LI='https://www.linkedin.com/in/bdombroski/'
 ICON='<svg viewBox="0 0 41 41" aria-hidden="true" fill="#fff"><circle cx="15" cy="14.2" r="1.75"/><path d="M13.5 17.4h3v9.3h-3zM18.4 17.4h2.9v1.3c.5-.9 1.5-1.6 2.9-1.6 2.9 0 3.5 1.9 3.5 4.4v5.2h-3v-4.6c0-1.100 0-2.500-1.550-2.500s-1.750 1.200-1.750 2.400v4.700h-3z"/></svg>'
 NAV=[('Home',''),('About','about'),('Background','background'),('Basins','basins'),('Contact','contact')]

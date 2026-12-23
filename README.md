@@ -6,4 +6,4 @@ Source for dgeosci.com, which runs on GitHub Pages.
 - **Words on the pages:** edit `_build/build.py`, then run `python3 _build/build.py`. It writes every page, so don't edit the `index.html` files by hand. It needs Python 3 with Pillow.
 - **Look:** `style.css`. Pictures are in `img/`, fonts and their licenses in `fonts/`.
 
-The `CNAME` file sets the site's address (www.dgeosci.com). Keep it in place.
+The `CNAME` file sets the site's address (dgeosci.com). Keep it in place.
